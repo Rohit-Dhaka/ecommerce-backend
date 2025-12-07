@@ -9,7 +9,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # Environment variables
-.env
 .env.*.local
 
 # OS and editor specific
@@ -21,7 +20,6 @@ Thumbs.db
 
 # Debug
 *.local
-.vscode/
 .idea/
 
 # Coverage directory used by testing tools
@@ -45,3 +43,4 @@ dump/
 
 # Mac system files
 *.DS_Store
+config.bat
